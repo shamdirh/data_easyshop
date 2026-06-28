@@ -1,0 +1,51 @@
+[
+  {
+    "id": "1",
+    "name": "Kopi Susu Gula Aren",
+    "price": 18000,
+    "category": "Minuman",
+    "image": "https://images.unsplash.com/photo-1658042968025-a52811c3c606?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a29waSUyMHN1c3UlMjBndWxhJTIwYXJlbnxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": "2",
+    "name": "Croissant Original",
+    "price": 22000,
+    "category": "Makanan",
+    "image": "https://images.unsplash.com/photo-1650139025913-648afad70b7a?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "3",
+    "name": "Ice Americano",
+    "price": 15000,
+    "category": "Minuman",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRU6CXOxbxmU15Vyxa1YNl3ad7_IqA7LIjyfxGuZm81g&s=10"
+  },
+  {
+    "id": "4",
+    "name": "Kentang Goreng",
+    "price": 17000,
+    "category": "Makanan",
+    "image": "https://plus.unsplash.com/premium_photo-1673198827803-eccb394ca070?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTczfHxLZW50YW5nJTIwR29yZW5nfGVufDB8fDB8fHww"
+  },
+  {
+    "id": "5",
+    "name": "Nasi Goreng Telor",
+    "price": 20000,
+    "category": "Makanan",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8yxPqooYoS0ezAmESxpnWkPDdOW7yaPxIy6SuO3UwEA&s=10"
+  },
+  {
+    "id": "6",
+    "name": "Nasi Putih Pecel Lele",
+    "price": 20000,
+    "category": "Makanan",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRODxJBO6L03MyqdoxvnJeIWKe8PcKdV6qH7284l6Efhw&s=10"
+  },
+  {
+    "id": "7",
+    "name": "Es Jeruk",
+    "price": 20000,
+    "category": "Minuman",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTJ7KlYnNl2SxfSayxyxEA3pr_ZJtW2zZn839riL73LA&s=10"
+  }
+]
